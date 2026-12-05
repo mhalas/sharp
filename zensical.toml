@@ -4,7 +4,6 @@ site_description = "Study Handbook for Aspiring & Rising Programmers: kompendium
 site_url = "https://mhalas.github.io/sharp/"
 repo_url = "https://github.com/mhalas/sharp"
 repo_name = "mhalas/sharp"
-edit_uri = "edit/master/docs/"
 
 # Nowy artykuł trzeba dopisać do nawigacji w sekcji swojej kategorii.
 nav = [
@@ -29,7 +28,6 @@ extra_css = ["stylesheets/levels.css"]
 [project.theme]
 language = "pl"
 features = [
-  "content.action.edit",
   "content.code.annotate",
   "content.code.copy",
   "content.tabs.link",
