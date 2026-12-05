@@ -1,0 +1,82 @@
+[project]
+site_name = "SHARP"
+site_description = "Study Handbook for Aspiring & Rising Programmers: kompendium wiedzy .NET do przygotowania do rekrutacji (junior / mid / senior)"
+site_url = "https://mhalas.github.io/sharp/"
+repo_url = "https://github.com/mhalas/sharp"
+repo_name = "mhalas/sharp"
+edit_uri = "edit/master/docs/"
+
+# Nowy artykuł trzeba dopisać do nawigacji w sekcji swojej kategorii.
+nav = [
+  { "Start" = "index.md" },
+  { "Ścieżki" = [
+    { "Junior" = "levels/junior.md" },
+    { "Mid" = "levels/mid.md" },
+    { "Senior" = "levels/senior.md" },
+  ] },
+  { ".NET" = ["dotnet/index.md"] },
+  { "Programowanie" = ["programming/index.md"] },
+  { "Bazy danych" = ["databases/index.md"] },
+  { "Message brokery" = ["messaging/index.md"] },
+  { "Docker" = ["docker/index.md"] },
+  { "Testowanie" = ["testing/index.md"] },
+  { "Kryptografia" = ["cryptography/index.md"] },
+  { "Git i wersjonowanie" = ["git/index.md"] },
+]
+
+extra_css = ["stylesheets/levels.css"]
+
+[project.theme]
+language = "pl"
+features = [
+  "content.action.edit",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+[project.theme.icon]
+logo = "lucide/book-open"
+repo = "fontawesome/brands/github"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "deep-purple"
+accent = "purple"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}

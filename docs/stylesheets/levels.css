@@ -1,0 +1,33 @@
+/*
+ * SHARP: oznaczenia poziomów junior / mid / senior.
+ *
+ *   Nagłówek z paskiem:  ## Junior { #junior .lvl-junior }
+ *   Plakietka w tekście: <span class="lvl lvl-mid">Mid</span>
+ */
+
+:root {
+  --sharp-junior: #2e9d1a;
+  --sharp-mid: #1f6fd1;
+  --sharp-senior: #8e3fd6;
+}
+
+.md-typeset .lvl-junior { --sharp-lvl: var(--sharp-junior); }
+.md-typeset .lvl-mid    { --sharp-lvl: var(--sharp-mid); }
+.md-typeset .lvl-senior { --sharp-lvl: var(--sharp-senior); }
+
+.md-typeset :is(h1, h2):is(.lvl-junior, .lvl-mid, .lvl-senior) {
+  padding-left: 0.6em;
+  border-left: 0.25em solid var(--sharp-lvl);
+}
+
+.md-typeset .lvl {
+  display: inline-block;
+  padding: 0 0.5em;
+  border: 1px solid var(--sharp-lvl);
+  border-radius: 0.2rem;
+  color: var(--sharp-lvl);
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  vertical-align: middle;
+}
